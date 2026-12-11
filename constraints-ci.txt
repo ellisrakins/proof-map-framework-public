@@ -1,14 +1,14 @@
 # Tested CI/verification dependency versions; public extras retain compatibility ranges.
-pytest==9.1.1
+pytest==9.2.0
 pytest-cov==7.1.0
-coverage==7.16.1
-hypothesis==6.168.1
-ruff==0.16.8
-mypy==2.3.1
+coverage==7.16.2
+hypothesis==6.168.5
+ruff==0.17.6
+mypy==2.4.1
 build==1.6.1
 twine==7.0.0
-playwright==1.63.0
-reportlab==5.0.1
+playwright==1.65.3
+reportlab==5.1.3
 jsonschema==4.26.0
 pylatexenc==2.11
 pypdf==6.21.4
